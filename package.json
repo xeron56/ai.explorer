@@ -6,8 +6,8 @@
   "private": true,
   "scripts": {
     "build": "next build",
-    "dev": "next dev",
-    "start": "next start",
+    "dev": "next dev -p 3000",
+    "start": "next start -p 3000",
     "types:check": "tsc --noEmit"
   },
   "dependencies": {

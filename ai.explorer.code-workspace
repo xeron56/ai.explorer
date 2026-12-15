@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../code-explorer"
+		},
+		{
+			"path": "../finance-explorer"
+		}
+	],
+	"settings": {}
+}
